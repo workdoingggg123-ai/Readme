@@ -1,289 +1,307 @@
- <div align="center">
+&#x20;\<div align="center">
 
-<!-- HERO SECTION -->
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=240&color=0:050816,30:102A43,65:087F8C,100:00D4AA&text=MEET%20PATEL&fontSize=66&fontColor=FFFFFF&fontAlignY=37&desc=DEVELOPER%20%7C%20AI%20ENTHUSIAST%20%7C%20PROBLEM%20SOLVER&descSize=16&descAlignY=60&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&height=240\&color=0:050816,30:102A43,65:087F8C,100:00D4AA\&text=MEET%20PATEL\&fontSize=66\&fontColor=FFFFFF\&fontAlignY=37\&desc=DEVELOPER%20%7C%20AI%20ENTHUSIAST%20%7C%20PROBLEM%20SOLVER\&descSize=16\&descAlignY=60\&animation=fadeIn)" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0D1117,50:161B22,100:238636&text=Meet%20Patel&fontColor=FFFFFF&fontSize=65&fontAlignY=38&desc=Developer%20%7C%20CSE%20Student%20%7C%20Tech%20Enthusiast&descAlignY=60&descSize=17" width="100%" />
+\<br/>
 
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=700&lines=Building+Ideas+Into+Real+Projects;Full-Stack+Development+Enthusiast;DSA+%7C+React+%7C+JavaScript+%7C+Python;Exploring+AI+%26+Machine+Learning;Learning.+Building.+Improving.+Repeating." alt="Typing SVG" />
-</a>
+\<img src="assets/meet-patel.webp" width="175" alt="Meet Patel" />
 
-<br/>
+# MEET PATEL
 
-<a href="https://github.com/meetpatel0963">
-<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Code-181717?style=for-the-badge&logo=github" />
-</a>
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-</a>
+### Exploring AI. Engineering Ideas. Building the Future.
 
-<img src="https://komarev.com/ghpvc/?username=meetpatel0963&style=for-the-badge&color=238636&label=PROFILE+VIEWS" alt="Profile views" />
+**CSE Student @ SSIT | Aspiring Full-Stack Developer & AI Engineer**
 
-</div>
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2600&pause=900&color=00D4AA&center=true&vCenter=true&width=700&lines=Exploring+the+world+of+Artificial+Intelligence.;Building+projects+with+React+and+JavaScript.;Solving+problems+with+C+and+DSA.;Learning+how+technology+can+change+the+world.;Leading%2C+learning+and+building+together](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=17\&duration=2600\&pause=900\&color=00D4AA\&center=true\&vCenter=true\&width=700\&lines=Exploring+the+world+of+Artificial+Intelligence.;Building+projects+with+React+and+JavaScript.;Solving+problems+with+C+and+DSA.;Learning+how+technology+can+change+the+world.;Leading%2C+learning+and+building+together)." />
 
----
+\<br/>
 
-## `$ whoami`
+\<a href="[https://github.com/workdoingggg123-ai](https://github.com/workdoingggg123-ai)">\<img src="[https://img.shields.io/badge/GitHub-Follow%20My%20Journey-181717?style=for-the-badge&logo=github&logoColor=00D4AA](https://img.shields.io/badge/GitHub-Follow%20My%20Journey-181717?style=for-the-badge\&logo=github\&logoColor=00D4AA)" />\</a>
+\<a href="[https://www.linkedin.com/in/meet-patel-29ba0a373/](https://www.linkedin.com/in/meet-patel-29ba0a373/)">\<img src="[https://img.shields.io/badge/LinkedIn-Let](https://img.shields.io/badge/LinkedIn-Let)'s%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />\</a>
+\<a href="[https://tasknexux.vercel.app/](https://tasknexux.vercel.app/)">\<img src="[https://img.shields.io/badge/Task%20Nexus-Live%20Project-087F8C?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Task%20Nexus-Live%20Project-087F8C?style=for-the-badge\&logo=vercel\&logoColor=white)" />\</a>
 
-```python
-class MeetPatel:
-    def __init__(self):
-        self.name = "Meet Patel"
-        self.role = "Computer Science Engineering Student"
-        self.college = "SSIT, Gandhinagar"
-        self.interests = [
-            "Full-Stack Development",
-            "Data Structures & Algorithms",
-            "Artificial Intelligence",
-            "Problem Solving",
-            "Open Source & Hackathons"
-        ]
-        self.current_focus = [
-            "React & Redux Toolkit",
-            "DSA using C",
-            "SQL & DBMS",
-            "Backend Development"
-        ]
-        self.goal = "Become a strong Full-Stack Developer & AI Engineer"
+\<br/>\<br/>
 
-    def mindset(self):
-        return "Build consistently. Learn deeply. Improve every day."
+**THINK BIG. BUILD BOLDLY. KEEP EVOLVING.**
 
-me = MeetPatel()
-```
-
-I'm a Computer Science Engineering student passionate about turning ideas into useful software. I enjoy exploring how things work, building projects from scratch, solving programming problems, and learning technologies that help me become a better developer.
-
-My journey is about more than writing code. I'm also interested in teamwork, leadership, hackathons, and collaborating with people who enjoy building things.
-
-**My philosophy:** Learn the fundamentals, build real projects, understand your mistakes, and keep improving.
+\</div>
 
 ---
 
-## ⚡ At a Glance
+## 01 / THE PERSON BEHIND THE CODE
 
-<table>
-<tr>
-<td width="50%" valign="top">
+Hey! I'm **Meet Patel**, a third-semester Computer Science Engineering student at **Shree Swaminarayan Institute of Technology (SSIT), Gandhinagar**, affiliated with Gujarat Technological University.
 
-### 🎓 Education
+I'm fascinated by technology, especially Artificial Intelligence, and how it can transform the way we live and work.
 
-- Computer Science Engineering
-- SSIT, Gandhinagar
-- Gujarat Technological University (GTU)
+I'm not just watching the AI revolution — I'm actively learning, experimenting with AI tools and models, building applications and strengthening my programming fundamentals.
 
-</td>
-<td width="50%" valign="top">
+I enjoy solving problems, exploring new technologies and experiencing that moment when complex logic finally makes sense.
 
-### 🏆 Academic Performance
+### A little more about me
 
-- Semester 1 SPI: **9.50**
-- Semester 2 SPI: **9.65**
-- Overall CPI: **9.58**
+- 🤖 Exploring Artificial Intelligence, AI tools and emerging technologies.
+- 💻 Building applications using JavaScript and React.
+- 🧠 Practicing Data Structures and Algorithms using C.
+- 🐍 Exploring Python and programming fundamentals.
+- 🎤 Interested in public speaking, communication and sharing ideas.
+- 🤝 Contributing to technical communities and student development.
+- 🏃 Learning discipline, teamwork and consistency through sports.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 👥 Leadership
-
-- Co-Lead, college Google Developer Group
-- Web Development Lead, Skill Development Club
-
-</td>
-<td width="50%" valign="top">
-
-### 🚀 Experience & Interests
-
-- Participated in 3 hackathons
-- Inter-college hackathons
-- Hackathon experience at Nirma University
-- Collaborative project development
-
-</td>
-</tr>
-</table>
+> Great developers don't just write code. They communicate ideas, solve meaningful problems and inspire others.
 
 ---
 
-## 🛠️ My Technology Stack
+## 02 / BEYOND THE CODE
 
-### 💻 Languages
+I believe becoming a good engineer is about more than technical knowledge.
 
-<p>
-<img src="https://skillicons.dev/icons?i=c,python,js,html,css" alt="C, Python, JavaScript, HTML and CSS" />
-</p>
+\<table> \<tr> \<td width="50%" valign="top">
 
-### ⚛️ Frontend Development
+### 🤖 Tech & AI
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react,redux,vite" alt="Frontend technologies" />
-</p>
+Exploring AI tools, models, programming and practical applications. Always curious about how emerging technology can solve real-world problems.
 
-### 🗄️ Databases & Backend
+\</td> \<td width="50%" valign="top">
 
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,nodejs,express" alt="Database and backend technologies" />
-</p>
+### 🎤 Communication
 
-### 🔧 Tools & Deployment
+Interested in public speaking, expressing ideas and connecting with people. I believe communication is an essential engineering skill.
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,netlify,postman" alt="Developer tools" />
-</p>
+\</td> \</tr> \<tr> \<td width="50%" valign="top">
 
-### 🧠 Core Computer Science
+### 🏃 Discipline & Sports
+
+Sports have taught me consistency, teamwork and performing under pressure — qualities I bring into projects and competitions.
+
+\</td> \<td width="50%" valign="top">
+
+### ⚡ Innovation
+
+I enjoy experimenting, learning new technologies and turning ideas into practical projects.
+
+\</td> \</tr> \</table>
+
+---
+
+## 03 / LEADERSHIP & COMMUNITY
+
+I enjoy being part of communities where people learn, collaborate and grow together.
+
+### Google Developer Group (GDG) — College Co-Lead
+
+Contributing to the developer community at college, encouraging technical learning, collaboration and knowledge sharing.
+
+### SSIT Skill Development Club — Web Development Lead
+
+Working with the Skill Development Club to encourage web development learning and practical technical skills among students.
+
+### Hackathon Experience
+
+🏆 Participated in **three hackathons**, including inter-college competitions and an event at Nirma University.
+
+These experiences help me develop teamwork, communication, adaptability and problem-solving skills.
+
+---
+
+## 04 / MY TECHNOLOGY UNIVERSE
+
+\<div align="center">
+
+### Programming Languages
+
+\<img src="[https://skillicons.dev/icons?i=c,python,html,css,js](https://skillicons.dev/icons?i=c,python,html,css,js)" />
+
+### Frontend Development
+
+\<img src="[https://skillicons.dev/icons?i=react,redux,vite](https://skillicons.dev/icons?i=react,redux,vite)" />
+
+### Tools & Platforms
+
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" />
+
+### Exploring Next
+
+\<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb,python](https://skillicons.dev/icons?i=nodejs,express,mongodb,python)" />
+
+\</div>
+
+### Core Computer Science
 
 - Data Structures and Algorithms
 - Arrays, Linked Lists, Stacks and Queues
-- Sorting, Searching and Recursion
-- Database Management Systems
-- SQL, Keys and Constraints
-- Problem Solving and Algorithm Analysis
+- Searching, Sorting and Recursion
+- Time and Space Complexity
+- DBMS and SQL
+- Relational Database Concepts
 
-<sub>My technology stack reflects technologies I've used or am learning. I continue to strengthen my fundamentals through practice and projects.</sub>
+*Technologies in the exploration section represent learning goals, not necessarily established project experience.*
 
 ---
 
-## 🚀 Projects I'm Building
+## 05 / ACADEMIC JOURNEY
 
-### 🔎 GitHub Profile Finder
+\<div align="center">
 
-A React application for searching GitHub users and exploring their profiles.
+| Academic milestone | Achievement |
+| :----------------- | :---------: |
+| Semester 1 SPI     |   **9.50**  |
+| Semester 2 SPI     |   **9.65**  |
+| Overall CPI        |   **9.58**  |
 
-**Highlights**
+\</div>
+
+Currently pursuing Computer Science Engineering at SSIT, Gandhinagar.
+
+I believe strong fundamentals, curiosity and practical experience are the foundation of becoming a great engineer.
+
+---
+
+## 06 / PROJECTS THAT I'VE BUILT
+
+### 01. GitHub Profile Finder
+
+**Discover developers. Explore GitHub profiles.**
+
+A React-based application that searches GitHub users and displays their profile information.
+
+**Features**
+
 - GitHub REST API integration
-- User search and profile details
-- Related user results
-- Profile information and repository exploration
+- Search GitHub users
+- Profile information display
+- Search results and profile cards
+- Loading and error handling
 
-[![Explore Repository](https://img.shields.io/badge/Explore-Repository-238636?style=for-the-badge&logo=github)](https://github.com/workdoingggg123-ai/React-GitProfile-FInder)
+`React` `JavaScript` `CSS` `GitHub REST API`
 
-### 📋 Task Nexus — Task Manager
+\<a href="[https://github.com/workdoingggg123-ai/React-GitProfile-FInder](https://github.com/workdoingggg123-ai/React-GitProfile-FInder)">↗ EXPLORE SOURCE CODE\</a>
 
-A web-based task management application focused on organizing everyday tasks.
+### 02. Task Nexus — Task Manager
 
-**Highlights**
-- HTML, CSS and JavaScript
-- LocalStorage-based persistence
-- Task filtering and completion tracking
-- Priority management and dark mode
+**Organize tasks. Manage priorities. Stay productive.**
 
-[![Live Demo](https://img.shields.io/badge/Live-Demo-58A6FF?style=for-the-badge&logo=vercel&logoColor=white)](https://tasknexux.vercel.app/)
-[![Source Code](https://img.shields.io/badge/Source-Code-181717?style=for-the-badge&logo=github)](https://github.com/workdoingggg123-ai/task_manager-2.0)
+A browser-based task management application designed to organize daily activities.
 
-### 🎬 Netflix UI Clone
+**Features**
 
-A frontend project inspired by the Netflix streaming interface.
+- Create and manage tasks
+- Priority-based organization
+- Completed and pending tasks
+- LocalStorage persistence
+- Dark mode
+- Dashboard and progress tracking
 
-**Focus areas**
-- HTML and CSS
-- Layout and visual design
-- Responsive interface development
+`HTML` `CSS` `JavaScript` `LocalStorage`
 
-[![Source Code](https://img.shields.io/badge/Explore-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/workdoingggg123-ai)
+\<a href="[https://tasknexux.vercel.app/](https://tasknexux.vercel.app/)">↗ LIVE DEMO\</a> · \<a href="[https://github.com/workdoingggg123-ai/task_manager-2.0](https://github.com/workdoingggg123-ai/task_manager-2.0)">SOURCE CODE\</a>
 
-### 🌦️ Other Projects & Experiments
+### 03. Netflix UI Clone
 
-- YouTube interface clone
-- GTU Student Registration
-- WhatsApp interface clone
-- Typing Speed Checker
-- Bookmarks Manager
-- Weather Application
+**Recreating a familiar streaming experience.**
 
-I use projects to turn concepts into practical experience and gradually improve code quality, usability, and maintainability.
+A frontend project inspired by Netflix, focused on layout, styling and visual design.
 
----
+`HTML` `CSS`
 
-## 🧩 Problem Solving
+\<a href="[https://meetntflix.netlify.app/](https://meetntflix.netlify.app/)">↗ LIVE DEMO\</a>
 
-I'm developing my problem-solving skills through DSA practice and coding challenges.
+### 04. Other Experiments
 
-- Practicing data structures using C
-- Learning recursion and sorting algorithms
-- Improving time and space complexity analysis
-- Working toward clearer, simpler solutions
-
-[![LeetCode](https://img.shields.io/badge/LeetCode-Practice-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/)
+| Project                  | Focus                   |
+| :----------------------- | :---------------------- |
+| YouTube UI Clone         | Frontend development    |
+| GTU Student Registration | Forms and UI            |
+| WhatsApp Interface Clone | Interface design        |
+| Typing Speed Checker     | JavaScript interactions |
+| Bookmarks Manager        | Browser functionality   |
+| Weather Application      | API integration         |
 
 ---
 
-## 👥 Leadership & Collaboration
+## 07 / PROBLEM SOLVING & DSA
 
-### Google Developer Group — College Co-Lead
+I practice Data Structures and Algorithms using C while developing my logical thinking and understanding of how programs work internally.
 
-Helping support a developer community centered on technology, learning, collaboration, and sharing knowledge.
+**Currently working on:**
 
-### Skill Development Club — Web Development Lead
+- Arrays and Strings
+- Linked Lists
+- Stacks and Queues
+- Circular Queues and Deques
+- Searching and Sorting
+- Recursion and Tower of Hanoi
+- Expression Conversion
+- Algorithm Complexity
 
-Focused on web development learning, practical skills, and encouraging students to build projects.
+\<div align="center">
 
-### Hackathons
+\<a href="[https://leetcode.com/](https://leetcode.com/)">\<img src="[https://img.shields.io/badge/LeetCode-Practice%20and%20Improve-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-Practice%20and%20Improve-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" />\</a>
 
-Participated in three hackathons, including inter-college events and an event at Nirma University.
-
-These experiences have helped me appreciate teamwork, idea validation, time management, and building solutions under deadlines.
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=meetpatel0963&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=meetpatel0963&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages" />
-
-<br/>
-
-<img width="95%" src="https://streak-stats.demolab.com?user=meetpatel0963&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
-
-</div>
+\</div>
 
 ---
 
-## 🟩 My Contribution Journey
+## 08 / GITHUB ANALYTICS
 
-<div align="center">
+\<div align="center">
 
-<img src="https://ghchart.rshah.org/238636/meetpatel0963" alt="GitHub contribution graph" width="95%" />
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=workdoingggg123-ai&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00D4AA&icon_color=00D4AA&text_color=FFFFFF&rank_icon=github](https://github-readme-stats.vercel.app/api?username=workdoingggg123-ai\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=050816\&title_color=00D4AA\&icon_color=00D4AA\&text_color=FFFFFF\&rank_icon=github)" />
 
-</div>
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=workdoingggg123-ai&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00D4AA&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=workdoingggg123-ai\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=050816\&title_color=00D4AA\&text_color=FFFFFF)" />
 
----
+\<br/>\<br/>
 
-## 🎯 What I'm Working Toward
+\<img width="90%" src="[https://streak-stats.demolab.com?user=workdoingggg123-ai&theme=tokyonight&hide_border=true&background=050816&ring=00D4AA&fire=00D4AA&currStreakLabel=00D4AA](https://streak-stats.demolab.com?user=workdoingggg123-ai\&theme=tokyonight\&hide_border=true\&background=050816\&ring=00D4AA\&fire=00D4AA\&currStreakLabel=00D4AA)" />
 
-- Strengthening DSA and problem-solving fundamentals
-- Building full-stack applications with React and backend technologies
-- Learning database design and writing better SQL
-- Exploring AI and machine learning fundamentals
-- Improving project architecture, deployment, and documentation
-- Contributing to collaborative development and open-source projects
+\</div>
 
 ---
 
-## 🤝 Let's Connect
+## 09 / CONTRIBUTION ACTIVITY
 
-I'm interested in connecting with developers, students, mentors, and builders who enjoy learning and creating technology.
+\<div align="center">
 
-<div align="center">
+\<img width="95%" src="[https://ghchart.rshah.org/00D4AA/workdoingggg123-ai](https://ghchart.rshah.org/00D4AA/workdoingggg123-ai)" alt="GitHub contribution graph" />
 
-<a href="https://github.com/meetpatel0963">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+\</div>
 
-<br/><br/>
+---
 
-### 💚 Keep learning. Keep building. Keep showing up.
+## 10 / WHAT'S NEXT?
 
-*"The goal isn't to know everything. It's to become better than yesterday."*
+My long-term goal is to combine software engineering and Artificial Intelligence to build useful, intelligent applications.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:238636,50:161B22,100:0D1117&height=110&section=footer" width="100%" />
+- [ ] Strengthen JavaScript and React.
+- [ ] Master Redux Toolkit.
+- [ ] Improve DSA and problem-solving.
+- [ ] Learn backend development and APIs.
+- [ ] Work with databases and full-stack architecture.
+- [ ] Explore AI and Machine Learning.
+- [ ] Build practical AI-powered applications.
+- [ ] Participate in more hackathons.
+- [ ] Contribute to open-source communities.
 
-</div>
+---
+
+## 11 / LET'S CONNECT
+
+I'm always excited to connect with developers, AI enthusiasts, mentors, students and ambitious people who are passionate about the future of technology.
+
+If you enjoy discussing AI, coding, startups, sports, innovation or big ideas — let's connect!
+
+\<div align="center">
+
+\<a href="[https://github.com/workdoingggg123-ai](https://github.com/workdoingggg123-ai)">\<img src="[https://img.shields.io/badge/GitHub-Follow%20My%20Journey-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow%20My%20Journey-181717?style=for-the-badge\&logo=github)" />\</a>
+
+\<a href="[https://www.linkedin.com/in/meet-patel-29ba0a373/](https://www.linkedin.com/in/meet-patel-29ba0a373/)">\<img src="[https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge\&logo=linkedin)" />\</a>
+
+\<br/>\<br/>
+
+### BUILDING TODAY. LEARNING EVERY DAY.
+
+**The future belongs to those who keep exploring.**
+
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:00D4AA,50:087F8C,100:050816](https://capsule-render.vercel.app/api?type=waving\&height=140\&section=footer\&color=0:00D4AA,50:087F8C,100:050816)" />
+
+\</div>
